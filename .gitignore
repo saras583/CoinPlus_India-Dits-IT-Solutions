@@ -1,0 +1,10 @@
+# Python virtual environment and bytecode
+backend/.venv/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/.pytest_cache/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
