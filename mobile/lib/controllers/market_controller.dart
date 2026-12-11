@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+
 import '../data/market_repository.dart';
 import '../data/watchlist_storage.dart';
 import '../models/coin.dart';
@@ -16,7 +17,7 @@ class MarketController extends ChangeNotifier {
 
   List<Coin> _coins = [];
   Set<String> _watchlist = {};
-  String _search = ''; 
+  String _search = '';
   CoinFilter _filter = CoinFilter.all;
   CoinSort _sort = CoinSort.marketCap;
   bool _loading = true;
